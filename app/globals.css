@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&family=Syne:wght@700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-cream: #FDFBF7;
+  --acid-green: #CCFF00;
+  --bubblegum-pink: #FFB2E6;
+  --deep-black: #111111;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--deep-black);
+  font-family: 'Nunito', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Utility for Y2K Pink Grid Background */
+.bg-pink-grid {
+  background-color: #FFB2E6;
+  background-image: 
+    linear-gradient(to right, rgba(17, 17, 17, 0.25) 1.5px, transparent 1.5px),
+    linear-gradient(to bottom, rgba(17, 17, 17, 0.25) 1.5px, transparent 1.5px);
+  background-size: 32px 32px;
+}
+
+/* Custom Yellow Grid for variation */
+.bg-cream-grid {
+  background-color: #FDFBF7;
+  background-image: 
+    linear-gradient(to right, rgba(17, 17, 17, 0.12) 1.5px, transparent 1.5px),
+    linear-gradient(to bottom, rgba(17, 17, 17, 0.12) 1.5px, transparent 1.5px);
+  background-size: 32px 32px;
+}
+
+/* Hard Neo-Pop Borders & Elements */
+.neo-border {
+  border: 3px solid #111111;
+}
+
+.neo-border-2 {
+  border: 2px solid #111111;
+}
+
+.neo-box {
+  border: 3px solid #111111;
+  box-shadow: 4px 4px 0px #111111;
+}
+
+.neo-box-lg {
+  border: 3px solid #111111;
+  box-shadow: 6px 6px 0px #111111;
+}
+
+.neo-btn-press {
+  transition: all 0.1s ease;
+}
+
+.neo-btn-press:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #111111 !important;
+}
+
+/* Hide standard Google Maps UI clutter when desired */
+.gmnoprint, .gm-style-cc {
+  display: none !important;
+}
+
+/* Hide Google logo on street view for clean screenshot aesthetic if needed */
+.gm-style-mojo {
+  display: none !important;
+}
+
+/* Animated Starburst Accent */
+@keyframes starburstRotate {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.1); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+.animate-starburst {
+  animation: starburstRotate 15s linear infinite;
+}
